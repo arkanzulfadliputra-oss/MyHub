@@ -1,5 +1,6 @@
 # CloneX-Hub
-**Hello Friends, I have made a hub shaped like an admin panel door. Enjoy!**
+**Hello Friends, I have made a hub shaped like an admin panel doors. Enjoy!**
+
 # **Window**
 ```lua
 local Library = loadstring(game:HttpGet("https://raw.githubusercontent.com/arkanzulfadliputra-oss/MyHub/refs/heads/main/CloneX/Source.lua"))()
